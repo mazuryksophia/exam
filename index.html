@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Мазурик, ПП-21з</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --header-left: #1fa7a2;
+      --header-right:#cfe2ef;
+      --text:#1f2937;
+      --muted:#4b5563;
+      --dot:#2aa5a3;
+    }
+
+    body{
+      font-family: 'Montserrat', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: rgba(10,10,10,0.06);
+    }
+
+    .site-header{
+      background: linear-gradient(90deg, var(--header-left) 0%, var(--header-right) 100%);
+      padding: 38px 0;
+      box-shadow: 0 1px 0 rgba(0,0,0,.06);
+    }
+    .site-header h1{
+      letter-spacing: .2px;
+      text-shadow: 0 1px 0 rgba(0,0,0,.08);
+    }
+
+    main.container{
+      max-width: 980px;
+    }
+
+    .card-like{
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.06);
+    }
+
+    .jquery-logo{
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+    }
+
+    .lead-text p{
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: .9rem;
+    }
+
+    .section-title{
+      font-weight: 600;
+      letter-spacing: .2px;
+    }
+
+    .dotted-divider{
+      border: 0;
+      border-top: 3px dotted var(--dot);
+      opacity: .8;
+      margin: 18px 0 14px;
+    }
+
+    .form-label{
+      font-weight: 600;
+      font-size: .95rem;
+      color: #374151;
+    }
+
+    .btn-register{
+      padding: 14px 18px;
+      font-weight: 700;
+      letter-spacing: .2px;
+    }
+
+    footer a{
+      color: #2563eb;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container text-center">
+      <h1 class="h2 text-white m-0">Уроки jQuery</h1>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <section class="card-like p-4 p-md-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-md-4 text-center">
+          <svg class="jquery-logo" viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="jQuery">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#2aa5ff"/>
+                <stop offset="1" stop-color="#0b4aa6"/>
+              </linearGradient>
+            </defs>
+            <path d="M356 44c-55 8-92 46-120 83-21 28-41 60-87 83-34 17-76 22-121 7 31 23 89 40 150 26 57-14 92-52 121-91 21-28 41-54 74-65 29-9 64-3 99 25-20-36-69-73-116-68z" fill="url(#g)" opacity=".95"/>
+            <path d="M388 92c-38 7-64 32-83 57-15 19-28 41-60 57-23 12-52 16-83 9 21 16 61 28 104 19 40-9 65-35 85-62 15-19 28-36 51-44 21-7 46-3 72 17-14-26-48-57-86-53z" fill="#1f7bdc" opacity=".95"/>
+            <path d="M412 132c-24 5-40 20-52 35-9 12-18 25-37 35-14 7-32 9-49 5 13 10 36 18 61 12 25-6 40-22 52-39 9-12 18-22 31-27 13-4 29-2 44 11-8-16-28-35-50-32z" fill="#0b4aa6" opacity=".95"/>
+            <text x="34" y="230" font-family="Montserrat, Arial" font-size="76" font-weight="700" fill="#111827">jQuery</text>
+          </svg>
+        </div>
+
+        <div class="col-12 col-md-8 lead-text">
+          <p><strong>jQuery</strong> — популярна JavaScript-бібліотека з відкритим кодом (ліцензія MIT). Її створили, щоб зробити роботу з елементами DOM простішою: зручно шукати елементи на сторінці, обробляти події, робити анімації та AJAX-запити.</p>
+          <p>Реалізація однакових функцій у різних проєктах часто змушує розробника писати схожий код багато разів. jQuery вирішує це тим, що дає готові інструменти і короткий синтаксис.</p>
+          <p>Модулі jQuery дозволяють один раз написати потрібну логіку, а потім використовувати її в різних частинах сайту — інколи буквально одним рядком коду.</p>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title text-center my-4">Заповнити анкету</h2>
+
+    <section class="card-like p-4">
+      <form id="studentForm" class="row g-3">
+        <div class="col-12 col-md-6">
+          <label class="form-label" for="firstName">Ім'я</label>
+          <input class="form-control" id="firstName" type="text" placeholder="Ваше ім'я" required>
+        </div>
+        <div class="col-12 col-md-6">
+          <label class="form-label" for="lastName">Прізвище</label>
+          <input class="form-control" id="lastName" type="text" placeholder="Ваше прізвище" required>
+        </div>
+        <div class="col-12">
+          <label class="form-label" for="email">Email</label>
+          <input class="form-control" id="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="col-12">
+          <label class="form-label" for="address">Адреса</label>
+          <input class="form-control" id="address" type="text" placeholder="Україна, Львів" required>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-success w-100 btn-register" type="submit">Зареєструватися</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="mt-4">
+      <div class="card-like p-3 p-md-4">
+        <div class="ratio ratio-16x9">
+          <iframe
+            src="https://www.youtube.com/embed/pfsef_VWFR8"
+            title="Уроки jQuery"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center mt-4 pb-3">
+      <hr class="dotted-divider">
+      <a href="https://drive.google.com/drive/folders/13mQEel9eAZjX_xwGRVankLi9PhfRgGqv?usp=drive_link" target="_blank" rel="noopener">© Мазурик, ПП-21з</a>
+    </footer>
+  </main>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    $(function(){
+      $('#studentForm').on('submit', function(e){
+        e.preventDefault();
+
+        const ok = $('#firstName').val().trim() && $('#lastName').val().trim() && $('#email').val().trim() && $('#address').val().trim();
+        if(!ok){
+          alert('Будь ласка, заповніть усі поля.');
+          return;
+        }
+
+        alert('Дякуємо! Анкету надіслано.');
+        this.reset();
+      });
+    });
+  </script>
+</body>
+</html>
